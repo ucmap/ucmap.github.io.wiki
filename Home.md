@@ -6,16 +6,14 @@ UCMap运行在Android平台上,该产品有两个版本，它们分别是OpenGL�
 
 - UCMap(OpenGL)
 
-  序号 | 名称 | 源码 | 说明
----------|----------|---------|---------
- A1 | B1 | C1|---------
- A2 | B2 | C2|---------
- A3 | B3 | C3|---------
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
 
 - UCMap(Skia)
 
-  序号 | 名称 | 源码 | 说明
----------|----------|---------|---------
- A1 | B1 | C1|---------
- A2 | B2 | C2|---------
- A3 | B3 | C3|---------
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
